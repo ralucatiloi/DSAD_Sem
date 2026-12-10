@@ -1,0 +1,18 @@
+# Private files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Mac files
+.DS_Store
+**/.DS_Store
+
+# PyCharm
+.idea/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
