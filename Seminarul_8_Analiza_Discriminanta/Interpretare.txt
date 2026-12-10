@@ -1,0 +1,11 @@
+Seminarul 8 – Interpretarea rezultatelor (de completat)
+
+1. Ce reprezintă grupurile și predictorii?
+2. Ce observați despre centrele grupurilor?
+3. Se verifică SST = SSW + SSB?
+4. Cum interpretați trace(T), trace(W), trace(B)?
+5. Ce predictori au valori F mai mari?
+6. Cum interpretați Lambda Wilks?
+7. Ce limite are setul de date demonstrativ?
+
+Comentariu final (6–10 propoziții):

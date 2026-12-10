@@ -1,0 +1,15 @@
+Seminarul 7 – Interpretarea rezultatelor (completați după rezolvare)
+
+1. Ce variabile sunt asociate predominant cu F1 înainte de rotație?
+
+2. Ce variabile sunt asociate predominant cu F2 înainte de rotație?
+
+3. Cum s-au modificat încărcările după rotația Varimax?
+
+4. A crescut criteriul Varimax? Ce înseamnă acest lucru?
+
+5. S-a păstrat suma pătratelor încărcărilor? De ce?
+
+6. Ce avantaj aduce rotația pentru interpretarea factorilor?
+
+Scrieți un comentariu final de 5–8 propoziții:
